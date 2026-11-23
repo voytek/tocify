@@ -1,228 +1,279 @@
-# Weekly ToC Digest (week of 2026-11-16)
+# Weekly ToC Digest (week of 2026-11-23)
 
-This week's selections prioritize methods relevant to neural signal processing, an area of particular interest as per the given criteria. None of the papers in this week’s list directly relate to the user’s highly specific interests in neural dynamics or time series analysis. Prioritized by relevance to physiological signal processing and neural dynamics. This week's items were filtered based on relevance to neural dynamics, physiological time series, and cross-species comparisons.
+Papers primarily clinical or lacking computational/neuroscience elements were deprioritized. No top matches for the specific neural dynamics interests provided. Papers relevant to neural dynamics, electrophysiology, and computational neuroscience are prioritized. Filtered items based on interests such as neural time series methods, oscillations, spectral dynamics, and physiological signal processing. Prioritized based on methods for physiological time series and neural oscillations.
 
-**Included:** 13 (score ≥ 0.35)  
+**Included:** 16 (score ≥ 0.35)  
 **Scored:** 17 total items
 
 ---
 
-## [Neurons in a dish are the newest computing machines](https://www.science.org/doi/abs/10.1126/science.aeo0641?af=R)
-*Science*  
-Score: **0.80**  
-Published: 2026-11-12T07:00:02+00:00
-Tags: neurons, computation, neural
+## [Do apparent rhythms in behaviour arise from aperiodic processes?](https://www.nature.com/articles/s41562-026-02613-2)
+*Nature Human Behav*  
+Score: **0.95**  
+Published: 2026-11-23T00:00:00+00:00
+Tags: aperiodic, oscillations, behavior
 
-This article explores neurons used in computational contexts, relevant for neural computation and physiology.
+The paper explores aperiodic processes in behavior, aligning with interests in oscillations and aperiodic dynamics.
 
 <details>
 <summary>RSS summary</summary>
 
-Science, Volume 394, Issue 6825, Page 707-708, November 2026. <br />
+<p>Nature Human Behaviour, Published online: 23 November 2026; <a href="https://www.nature.com/articles/s41562-026-02613-2">doi:10.1038/s41562-026-02613-2</a></p>Do apparent rhythms in behaviour arise from aperiodic processes?
 
 </details>
 
 ---
 
-## [​​QSVQ-Net: A morphology-conditioned spiking–variational quantum network for interpretable brain tumour MRI classification](https://www.nature.com/articles/s41598-026-76936-5)
-*Scientific Reports*  
-Score: **0.75**  
-Published: 2026-11-16T00:00:00+00:00
-Tags: neural network, MRI, brain
-
-Focuses on neural networks and morphology in brain applications, with potential crossover to timescale and signal processing interests.
-
-<details>
-<summary>RSS summary</summary>
-
-<p>Scientific Reports, Published online: 16 November 2026; <a href="https://www.nature.com/articles/s41598-026-76936-5">doi:10.1038/s41598-026-76936-5</a></p>​​QSVQ-Net: A morphology-conditioned spiking–variational quantum network for interpretable brain tumour MRI classification
-
-</details>
-
----
-
-## [Non-canonical subthalamic nucleus projections regulate motor variability](https://www.biorxiv.org/content/10.64898/2026.11.12.765751v1?rss=1)
+## [Investigating Motor Skill Acquisition in Mice and Humans: Towards A Cross-Species Paradigm](https://www.biorxiv.org/content/10.64898/2026.11.20.768070v1)
 *bioRxiv*  
-Score: **0.70**  
-Published: 2026-11-12T00:00:00+00:00
-Tags: neural dynamics, motor control, electrophysiology
+Score: **0.90**  
+Published: 2026-11-23T00:00:00+00:00
+Tags: cross-species, electrophysiology, timescales
 
-Discusses regulation of motor variability, relevant to neural dynamics and electrophysiological study.
+This study involves cross-species electrophysiology and aligns with interests in neuronal timescales.
 
 <details>
 <summary>RSS summary</summary>
 
-Regulation of motor variability is a key hallmark of motor skill learning, balancing motor exploration with optimization of identified task solutions. Nevertheless, the underlying circuit mechanisms in the mammalian brain remain largely unknown. Subnuclei of the dorsal striatum in the basal ganglia promote stereotyped or variable behavior, respectively, and deep brain stimulation of the downstream subthalamic nucleus (STN) can alter motor variability. We therefore tested whether the STN regulate…
+Relating non-invasive observations of human brain plasticity to cellular processes identified in animal models remains a major challenge in neuroscience. We address this challenge by introducing a paradigm for studying motor skill acquisition across species. We designed a human chopstick grasping task modeled after the rodent single-pellet reaching task, resulting in a comparable sequence of reach-to-grasp movements across species. We studied 48 young adult male C57BL/6N mice and 71 young men, c…
 
 </details>
 
 ---
 
-## [Nucleus reuniens gates selective hippocampal-prefrontal interactions during NREM sleep](https://www.biorxiv.org/content/10.64898/2026.11.11.765971v1?rss=1)
-*bioRxiv*  
-Score: **0.70**  
-Published: 2026-11-13T00:00:00+00:00
-Tags: electrophysiology, timescales, methods
+## [ECG foundation models for cardiovascular screening in a cohort of young competitive athletes](https://www.nature.com/articles/s41746-026-03474-9)
+*npj Digital Med*  
+Score: **0.90**  
+Published: 2026-11-21T00:00:00+00:00
+Tags: ECG, methods, signal processing
 
-This study uses in vivo electrophysiology in rats, relevant to oscillations and inter-regional neural dynamics.
+This paper focuses on ECG foundation models, aligning well with physiological signal processing interests.
 
 <details>
 <summary>RSS summary</summary>
 
-Memory consolidation requires functional synchrony between the hippocampus (HC) and the medial prefrontal cortex (mPFC). The nucleus reuniens (RE) is a structural and functional hub between HC and mPFC. Here, we used in vivo electrophysiology to monitor the hippocampal-thalamic-prefrontal network in rats during non-rapid eye movement (NREM) sleep. We identified ripple-like activity in the RE (120 Hz peak frequency, 45 ms oscillatory duration) that occurred most frequently during NREM sleep and w…
+<p>npj Digital Medicine, Published online: 21 November 2026; <a href="https://www.nature.com/articles/s41746-026-03474-9">doi:10.1038/s41746-026-03474-9</a></p>ECG foundation models for cardiovascular screening in a cohort of young competitive athletes
 
 </details>
 
 ---
 
-## [A consensus spinal cord cell-type atlas across mouse, macaque, and human](https://www.cell.com/neuron/fulltext/S0896-6273(26)00776-2?rss=yes)
+## [Ramping-up hippocampal ripples and their neocortical coupling support human visual short-term memory](https://elifesciences.org/articles/111304)
+*eLife*  
+Score: **0.90**  
+Published: 2026-11-20T00:00:00+00:00
+Tags: EEG, oscillations, hippocampal
+
+Focuses on hippocampal ripple activity and EEG, relevant to oscillations and electrophysiology.
+
+<details>
+<summary>RSS summary</summary>
+
+Emerging evidence suggests that the hippocampus contributes to visual short-term memory (VSTM). However, the neural mechanisms through which hippocampal activity supports the maintenance of VSTM representations remain largely unknown. Here, using intracranial EEG recordings from human participants performing a delayed match-to-sample task for naturalistic objects, we investigated the role of hippocampal ripple activity—brief high-frequency oscillations associated with memory replay—in VSTM maint…
+
+</details>
+
+---
+
+## [Spectral envelopes of facial movements predict intention, cortical representations, and neural prosthetic control](https://www.cell.com/neuron/fulltext/S0896-6273(26)00812-3?rss=yes)
 *Neuron*  
-Score: **0.70**  
-Published: 2026-11-12T00:00:00+00:00
-Tags: atlas, cross-species, neurons
+Score: **0.85**  
+Published: 2026-11-20T00:00:00+00:00
+Tags: spectral, timeseries, neural
 
-The cross-species atlas provides insights into neural organization across species, relevant for cross-species electrophysiology.
+This study uses spectral envelopes to analyze movements, relevant to spectral parameterization and neural time series methods.
 
 <details>
 <summary>RSS summary</summary>
 
-Schmitz, Johansen, et al. build a consensus cell type atlas of the mammalian spinal cord, integrating gene expression, chromatin accessibility, and spatial data across human, macaque, and mouse. Cell identity and laminar position are broadly conserved, while the dorsal horn emerges as the main site of neuronal expression divergence.
+Hakim et al. introduce face-rhythm, an unsupervised method that tracks and decomposes rodent facial video into components that describe the instantaneous magnitude of movement patterns. Components are consistent across animals, predict expected outcomes during conditioning and operant control, and explain more cortical variance at a lower rank than other methods.
 
 </details>
 
 ---
 
-## [Constrained Geometric Approach for Robust Local Optic Axis Estimation with Single Input Polarization Sensitive Optical Coherence Tomography](https://www.biorxiv.org/content/10.64898/2026.11.13.766340v1?rss=1)
+## [Causal dynamic resonance reduces false positives in detecting causality](https://www.pnas.org/doi/abs/10.1073/pnas.2518099123?af=R)
+*PNAS*  
+Score: **0.80**  
+Published: 2026-11-19T08:00:00+00:00
+Tags: methods, neuroscience, computational
+
+Presents a novel method for analyzing causal interactions in neural networks, which aligns with computational neuroscience methods.
+
+<details>
+<summary>RSS summary</summary>
+
+Proceedings of the National Academy of Sciences, Volume 123, Issue 47, November 2026. <br />SignificanceA major challenge in neuroscience is distinguishing true causal interactions from spurious connections in complex neural networks. Here, we introduce a nonlinear dynamical analysis framework that accurately identifies causal relationships ...
+
+</details>
+
+---
+
+## [Distinct effects of aging and hearing loss on mouse auditory cortex](https://www.biorxiv.org/content/10.64898/2026.11.20.768133v1)
+*bioRxiv*  
+Score: **0.75**  
+Published: 2026-11-23T00:00:00+00:00
+Tags: auditory, neural dynamics, aging
+
+Focus on changes in auditory cortex activity with aging involves neuronal dynamics.
+
+<details>
+<summary>RSS summary</summary>
+
+Age-related hearing loss is accompanied by changes in auditory cortical activity, but it remains unclear which changes reflect aging itself and which depend on the loss of peripheral input. Here we compared spontaneous and sound-evoked activity in the auditory cortex of awake C57BL/6J (C57) mice, which develop early-onset hearing loss, with that of C57BL/6J x CBA/Ca F1 hybrid mice, which retain their hearing. In both strains, aging increased the irregularity of spontaneous firing and reduced the…
+
+</details>
+
+---
+
+## [Cognitive control networks in human and macaque](https://elifesciences.org/articles/111502)
+*eLife*  
+Score: **0.75**  
+Published: 2026-11-20T00:00:00+00:00
+Tags: cross-species, neural, cognitive
+
+Cross-species cognitive control networks study, relevant to cross-species electrophysiology.
+
+<details>
+<summary>RSS summary</summary>
+
+A much-replicated finding in human brain imaging is a distributed ‘multiple-demand’ or MD system, increasing in activity for many kinds of cognitive demand, and centrally involved in cognitive control. MD regions are proposed to encode a distributed mental model of critical task events, bound together in the roles and relationships needed to direct action selection. Though previous data hint at a corresponding network in the macaque, there has been no direct comparison to human data. Here we use…
+
+</details>
+
+---
+
+## [Preparatory beta activity reflects the precision demands of an upcoming movement](https://www.biorxiv.org/content/10.64898/2026.11.20.765987v1)
+*bioRxiv*  
+Score: **0.70**  
+Published: 2026-11-23T00:00:00+00:00
+Tags: EEG, beta activity, motor control
+
+The study involves EEG beta activity, tied to neural oscillations and precision demands in motor tasks.
+
+<details>
+<summary>RSS summary</summary>
+
+Noise and external disturbances continuously push the limb away from its intended path, but not every deviation compromises the goal of an action. The accuracy constraints of a task define the range of acceptable endpoints and thereby set its precision demands, that is, how much noise must be attenuated for the task to succeed. Whether neural activity during movement preparation reflects these precision demands remains largely unexplored. We recorded electroencephalography (EEG) while healthy hu…
+
+</details>
+
+---
+
+## [Shape-informed cardiac mechanics surrogates in data-scarce regimes via geometric encoding and generative augmentation](https://www.nature.com/articles/s41746-026-03383-x)
+*npj Digital Med*  
+Score: **0.70**  
+Published: 2026-11-20T00:00:00+00:00
+Tags: ECG, signal processing, methods
+
+Involves physiological signal processing in cardiac mechanics, relevant to the interest in ECG and signal processing.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>npj Digital Medicine, Published online: 20 November 2026; <a href="https://www.nature.com/articles/s41746-026-03383-x">doi:10.1038/s41746-026-03383-x</a></p>Shape-informed cardiac mechanics surrogates in data-scarce regimes via geometric encoding and generative augmentation
+
+</details>
+
+---
+
+## [Mechanical strain and strain rate define thresholds of single-cell and ensemble calcium disruption in traumatic brain injury](https://www.biorxiv.org/content/10.64898/2026.11.20.768182v1)
 *bioRxiv*  
 Score: **0.65**  
-Published: 2026-11-16T00:00:00+00:00
-Tags: PSOCT, signal processing, imaging
+Published: 2026-11-23T00:00:00+00:00
+Tags: calcium dynamics, neural injury, signal processing
 
-Focus on neuroimaging and tracking, relevant for physiological signal processing and methodology.
+Investigates calcium dynamics in neural tissue, relevant to physiological signal processing.
 
 <details>
 <summary>RSS summary</summary>
 
-Polarization-sensitive optical coherence tomography (PSOCT) enables label-free, depth-resolved microstructure mapping in biological tissues, making it a powerful tool for studying myelinated fiber structures in the brain. Conventional single-input PSOCT measures cumulative retardance and apparent optic axis, which become inaccurate when fibers cross over depth. In single-input PSOCT systems, local optic axis estimation is challenging due to high noise levels, limiting the reliability of depth-re…
+Mechanically induced brain injury triggers rapid cellular responses that shape long-term neurological outcomes, yet the early evolution of functional network disruption remains poorly defined. In particular, how neuronal activity changes within seconds of deformation and whether these responses determine subsequent circuit organization remain unknown. Here, we combined controlled mechanical stretch with high-speed calcium imaging to measure neuronal calcium dynamics within seconds of injury and …
 
 </details>
 
 ---
 
-## [Distinct prelimbic microcircuits control sensory and affective dimensions of neuropathic pain](https://www.nature.com/articles/s41593-026-02498-4)
-*Nature Neuroscience*  
-Score: **0.60**  
-Published: 2026-11-16T00:00:00+00:00
-Tags: neurophysiology, microcircuits
-
-Neurophysiological study on microcircuits, providing insights into neural processing relevant to dynamic neural systems.
-
-<details>
-<summary>RSS summary</summary>
-
-<p>Nature Neuroscience, Published online: 16 November 2026; <a href="https://www.nature.com/articles/s41593-026-02498-4">doi:10.1038/s41593-026-02498-4</a></p>Gan et al. report the cellular mechanisms underlying dysbalance of prefrontal brain activity in mice with neuropathic pain and delineate the circuitry through which the prefrontal cortex exerts top-down control of sensory and emotional aspects of pain.
-
-</details>
-
----
-
-## [Neural dynamics track the approach to physical exhaustion](https://www.biorxiv.org/content/10.64898/2026.11.12.766118v1?rss=1)
+## [Cross-domain competition for memory reactivation resources during sleep](https://www.biorxiv.org/content/10.64898/2026.11.20.768209v1)
 *bioRxiv*  
 Score: **0.60**  
-Published: 2026-11-13T00:00:00+00:00
-Tags: EEG, oscillations, methods
+Published: 2026-11-23T00:00:00+00:00
+Tags: memory, consolidation, neural dynamics
 
-Focus on neural dynamics with EEG methods links to interest in oscillatory and physiological signal processing.
+Touches on memory consolidation processes, applicable to neuronal timescales and dynamics.
 
 <details>
 <summary>RSS summary</summary>
 
-Physical exhaustion has long been described through its cardiorespiratory and metabolic cost, while the neural dynamics of its approach remain largely unexplored. Here we recorded high-density electroencephalography in 28 trained cyclists during a maximal incremental test to characterise how neural dynamics change towards exhaustion. As physiological strain rose, oscillatory power shifted to lower frequencies, neural activity became more regular and predictable, and functional coupling extended …
+Targeted Memory Reactivation (TMR) enhances the consolidation of both declarative and procedural memories. As previous research highlights the importance of cross-domain interactions in shaping memory consolidation, we investigated here whether interacting memories from different domains can be co-reactivated by TMR during post-learning sleep, and in turn enhance consolidation. In a fully within-subject design, twenty-four young, healthy participants learned both a motor and an object sequence l…
 
 </details>
 
 ---
 
-## [Collaboration across scales: More than the sum of its parts](https://www.cell.com/cell/fulltext/S0092-8674(26)01282-1?rss=yes)
-*Cell*  
+## [Multimodal alterations of brain structure and function after electroconvulsive therapy in psychiatric disorders: a voxel-based meta-analysis](https://www.nature.com/articles/s41398-026-04582-6)
+*Trans Psychiatry*  
 Score: **0.60**  
-Published: 2026-11-12T00:00:00+00:00
-Tags: brain mapping, neuroscience, frameworks
+Published: 2026-11-21T00:00:00+00:00
+Tags: brain, psychiatric, function
 
-The article highlights comprehensive frameworks for human brain mapping, touching on neural dynamics.
+Involves brain structure and function alterations but less focused on user's key methods or data science aspects.
 
 <details>
 <summary>RSS summary</summary>
 
-Science is collaborative by nature, but some questions require coordination on an exceptional scale. Among them is the challenge of creating a comprehensive reference framework for the human brain. In this issue of Cell, together with papers published in Cell Genomics, Cell Reports, Cell Reports Methods, Cell Systems, and Neuron, we present the first publication package from the NIH BRAIN Initiative Cell Atlas Network (BICAN).
+<p>Translational Psychiatry, Published online: 21 November 2026; <a href="https://www.nature.com/articles/s41398-026-04582-6">doi:10.1038/s41398-026-04582-6</a></p>Multimodal alterations of brain structure and function after electroconvulsive therapy in psychiatric disorders: a voxel-based meta-analysis
 
 </details>
 
 ---
 
-## [From the human genome to the human brain cell atlas](https://www.cell.com/cell/fulltext/S0092-8674(26)01284-5?rss=yes)
-*Cell*  
-Score: **0.60**  
-Published: 2026-11-12T00:00:00+00:00
-Tags: brain atlas, neuroscience, cross-species
-
-Focuses on cross-species brain mapping, relevant for understanding neural structure and function.
-
-<details>
-<summary>RSS summary</summary>
-
-The BRAIN Initiative Cell Atlas Network (BICAN) is establishing an evolving reference for neuroscience by integrating cell identities, anatomy, and multimodal evidence across species. In analogy with the Human Genome Project, the BICAN basal ganglia atlas is a model for a federated reference to advance understanding of brain organization, function, variation, and disease.
-
-</details>
-
----
-
-## [Cross-species multiomic atlas of the primate basal ganglia](https://www.cell.com/cell/fulltext/S0092-8674(26)01256-0?rss=yes)
-*Cell*  
-Score: **0.60**  
-Published: 2026-11-12T00:00:00+00:00
-Tags: basal ganglia, cross-species, multimodal
-
-Includes neural data on cross-species comparisons, touching on electrophysiological and anatomical aspects.
-
-<details>
-<summary>RSS summary</summary>
-
-A cross-species multiomic atlas of the primate basal ganglia aligns 1.8 million nuclei from human, macaque, and marmoset into 61 cell types conserved over 76 million years. The atlas reveals that dorsal-ventral spatial identity is more evolutionarily constrained than direct and indirect pathway or striosome and matrix identity, identifies a distinct SMYD2-HTR7 spiny projection neuron type, and links regulatory sequence grammars and psychiatric risk variants to specific cell populations.
-
-</details>
-
----
-
-## [Generalized hippocampal replay exhibits memory recall-like dynamics](https://www.biorxiv.org/content/10.64898/2026.11.12.766222v1?rss=1)
-*bioRxiv*  
-Score: **0.55**  
-Published: 2026-11-12T00:00:00+00:00
-Tags: hippocampus, neural timescales, dynamics
-
-Addresses neural timescales with a focus on hippocampal dynamics, relevant to computational modeling.
-
-<details>
-<summary>RSS summary</summary>
-
-Hippocampal replay has been intensely studied for theorized roles in memory consolidation, credit assignment in reinforcement learning, and online planning. Much work in the field assumes that replayed trajectories traverse states smoothly and sequentially, in either forward or reverse order of experience. In a synthetic setting, we demonstrate that incorrect transition priors lead to systematic decoding error and show how model comparison addresses this issue. We compare a diverse set of transi…
-
-</details>
-
----
-
-## [Enhanced skin tone and blood estimation through AI-enabled upscaling of discrete reflectance spectra](https://www.nature.com/articles/s41746-026-03429-0)
-*npj Digital Med*  
+## [Metabolite profiling insights into bipolar disorder, major depressive disorder, and schizophrenia](https://www.nature.com/articles/s41398-026-04559-5)
+*Trans Psychiatry*  
 Score: **0.50**  
-Published: 2026-11-13T00:00:00+00:00
-Tags: AI, methods, ECG
+Published: 2026-11-20T00:00:00+00:00
+Tags: metabolomics, psychology
 
-Involves AI-driven physiological signal processing, potentially relevant to ECG/respiration.
+Includes metabolite profiling which is better grounded than straightforward clinical studies.
 
 <details>
 <summary>RSS summary</summary>
 
-<p>npj Digital Medicine, Published online: 13 November 2026; <a href="https://www.nature.com/articles/s41746-026-03429-0">doi:10.1038/s41746-026-03429-0</a></p>Enhanced skin tone and blood estimation through AI-enabled upscaling of discrete reflectance spectra
+<p>Translational Psychiatry, Published online: 20 November 2026; <a href="https://www.nature.com/articles/s41398-026-04559-5">doi:10.1038/s41398-026-04559-5</a></p>Metabolite profiling insights into bipolar disorder, major depressive disorder, and schizophrenia
+
+</details>
+
+---
+
+## [Potential and pitfalls of artificial intelligence to address disparities in epilepsy](https://www.nature.com/articles/s41582-026-01287-8)
+*Nature Rev Neurol*  
+Score: **0.50**  
+Published: 2026-11-20T00:00:00+00:00
+Tags: AI, epilepsy, neural dynamics
+
+Application of AI to epilepsy offers some intersection with neural dynamics and data science.
+
+<details>
+<summary>RSS summary</summary>
+
+<p>Nature Reviews Neurology, Published online: 20 November 2026; <a href="https://www.nature.com/articles/s41582-026-01287-8">doi:10.1038/s41582-026-01287-8</a></p>A high proportion of people with epilepsy globally have limited access to the necessary expertise and resources for effective diagnosis and treatment. In this Review, Otte et al. examine how artificial intelligence tools can help to address disparities and improve global epilepsy care.
+
+</details>
+
+---
+
+## [Tensor decomposition for data-driven analysis of OP-MEG: a feasibility study](https://www.biorxiv.org/content/10.64898/2026.11.20.766579v1?rss=1)
+*bioRxiv*  
+Score: **0.40**  
+Published: 2026-11-23T00:00:00+00:00
+Tags: methods, MEG, signal processing
+
+This study involves neural data analysis using tensor decomposition, relevant to multi-dimensional neural signal processing.
+
+<details>
+<summary>RSS summary</summary>
+
+Optically Pumped Magnetometer magnetoencephalography (OP-MEG) enables flexible, close-to-scalp recordings unlocking access to new patient cohorts and naturalistic paradigms. The data collected during OP-MEG sessions is naturally multi-dimensional, often containing information across patients, trials, conditions, space, frequency and time which can be stored in tensors. Canonical polyadic decomposition (CPD) is an unsupervised method that separates multidimensional data into components with linke…
 
 </details>
 
